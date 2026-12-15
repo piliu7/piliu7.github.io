@@ -1,0 +1,9 @@
+# Files Git should never track or publish.
+
+# Hidden files macOS creates in folders
+.DS_Store
+._*
+
+# App settings that don't belong in the site
+.obsidian/
+.vscode/
